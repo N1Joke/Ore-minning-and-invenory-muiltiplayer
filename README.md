@@ -21,7 +21,7 @@
 - Локальный игрок двигает свой `CharacterController` напрямую каждый `FixedUpdate` на основе ввода
 - `NetworkTransformReliable` (Client Authority = true) синхронизирует позицию и поворот на сервер и остальным клиентам
 
-Компонент `MovementSimulation` содержит детерминированную логику (`CharacterController.Move`, гравитация, прыжок) и вызывается только на стороне владельца.
+Компонент `MovementSimulation` содержит детерминированную логику (`CharacterController.Move`, гравитация) и вызывается только на стороне владельца.
 
 ---
 
