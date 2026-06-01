@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Default Local Group
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: Default Local Group
+  m_GUID: 2d822590dc2332f44ad9d65a98539699
+  m_SerializeEntries: []
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 975bef55091144046badaf8271fc9a9f, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: c910d3002bab5464a87eca57f4ce4b55, type: 2}
+    - {fileID: 11400000, guid: 85faaa4a72033074e95fb4380bca0c88, type: 2}
+  m_FolderEntryCache: []
+  <FlaggedDuringContentUpdateRestriction>k__BackingField: 0
+  m_CurrentHash:
+    'bytes[0]': 44
+    'bytes[1]': 172
+    'bytes[2]': 100
+    'bytes[3]': 174
+    'bytes[4]': 195
+    'bytes[5]': 241
+    'bytes[6]': 66
+    'bytes[7]': 35
+    'bytes[8]': 68
+    'bytes[9]': 204
+    'bytes[10]': 147
+    'bytes[11]': 158
+    'bytes[12]': 72
+    'bytes[13]': 122
+    'bytes[14]': 95
+    'bytes[15]': 191

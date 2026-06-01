@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1333bb7ebd1c2b429dafe76f0ee5abc, type: 3}
+  m_Name: FlaskDefinition
+  m_EditorClassIdentifier: Assembly-CSharp::ZooWorld.Infrastructure.Data.ItemDefinitionSO
+  ItemType: 1
+  DisplayName: Flask
+  MaxDurability: 100
+  StaminaCost: 0
+  StaminaRecovery: 30
+  DirtyWaterDamage: 15
+  WorldPrefab: {fileID: 4503722008176828304, guid: 364c2f0556e1f944ba5370b8fd238254, type: 3}
+  VisualPrefab: {fileID: 4191827500326936300, guid: a1dca91988931f348b84bcc2414e3e01, type: 3}
+  Icon: {fileID: 0}
